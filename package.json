@@ -1,0 +1,26 @@
+{
+  "name": "aquawheat-ai",
+  "version": "1.0.0",
+  "description": "Wheat Water AI - FAO56-based irrigation decision support",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "lucide-react": "^0.555.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react-swc": "^3.7.1",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.5"
+  }
+}
